@@ -3,6 +3,11 @@ package instruments;
 
 public class PercussionInstrument extends Instrument {
 
+    static {
+        System.out.println("Clase PercussionInstrument cargada");
+
+    }
+
     public PercussionInstrument(float price, String name) {
 
         super (price, name);
@@ -18,6 +23,8 @@ public class PercussionInstrument extends Instrument {
         System.out.println("Està sonant un instrument de percussió");
 
     }
+
+
 
 
 
