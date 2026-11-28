@@ -8,6 +8,10 @@ public class PercussionInstrument extends Instrument {
 
     }
 
+    {
+        System.out.println("Bloque de inicialización de PercussionInstrument");
+    }
+
     public PercussionInstrument(float price, String name) {
 
         super (price, name);
